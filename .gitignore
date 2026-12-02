@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+cmake-build-*/
+
+# Data and outputs
+data/
+results/
+*.log
+*.paths.txt
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.pyc
